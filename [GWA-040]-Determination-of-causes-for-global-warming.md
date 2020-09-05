@@ -12,6 +12,8 @@ Feature Selection: Feature selection was performed by using Recursive feature el
 
 Using the three variables, a linear multivariate regression model was fitted using the training data. Satisfactory levels of Adjusted R square (0.76), overall model significance(f-statistics), individual parameter significance were achieved. Further to check for any possibility of overfitting, the model was applied to an independent test data set. Root mean squared error statistics was calculated and was found to be 0.13 (lower than the advised value of 0.3). Therefore, overfitting was not found to be a concern.
 
+```python
+
 Results: Ordinary least squares
 ========================================================================================================================
 Model:                                 OLS                                Adj. R-squared:                       0.758   
