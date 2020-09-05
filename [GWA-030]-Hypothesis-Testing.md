@@ -11,8 +11,7 @@ Results:
 The difference between both of these groups were found to be statistically significant at a confidence level of 95% and significance level of 0.05. Based on the t-test analysis I was able to reject the null hypothesis.
 
 Graphs:
-[Arctic Ice Melting trend](https://github.com/Neelam91/Global-Warming-Analysis/blob/master/Graphs/Arctic_ice_melting.png)
-
+![Arctic Ice Melting trend](https://github.com/Neelam91/Global-Warming-Analysis/blob/master/Graphs/Arctic_ice_melting.png)
 
 
 
