@@ -14,6 +14,8 @@ Graphs:
 ![Arctic Ice Melting trend](https://github.com/Neelam91/Global-Warming-Analysis/blob/master/Graphs/Arctic_ice_melting.png)
 
 
+![Average Global Temperature trend](https://github.com/Neelam91/Global-Warming-Analysis/blob/master/Graphs/global_temp.png)
+
 
 
 
