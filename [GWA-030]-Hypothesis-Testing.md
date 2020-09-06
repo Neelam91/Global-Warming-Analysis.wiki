@@ -23,7 +23,7 @@ As per the global average temperature graph world's average temperature is risin
 
 ![Sea Level Rise trend](https://github.com/Neelam91/Global-Warming-Analysis/blob/master/Graphs/sea_level_rise.png)
 
-Based on the Sea Level Rise graph the average rate of rise is increasing since 1979. The rate of seal level rise has increased from 16.6% in decade 2000 to 26.76% in recent decade. 
+Based on the Sea Level Rise graph the average rate of rise is increasing since 1979. The rate of seal level rise has increased from 7 inches in 2000 to 9.5 inches in 2016. As per the graph the average rate of sea level rise is constantly increasing.
 
 
 
